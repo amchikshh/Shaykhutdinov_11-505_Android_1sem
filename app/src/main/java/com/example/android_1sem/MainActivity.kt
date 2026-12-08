@@ -33,6 +33,7 @@ class MainActivity : AppCompatActivity() {
 
         setContent {
             MaterialTheme {
+
                 Screen()
             }
         }
@@ -51,7 +52,7 @@ class MainActivity : AppCompatActivity() {
         val isValid = n != null && n in 0..10
 
         Column(
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+            verticalArrangement = Arrangement.Center,
             modifier = Modifier
                 .fillMaxSize()
                 .padding(16.dp)
