@@ -1,4 +1,7 @@
 package com.example.android_1sem
 
-class Game {
-}
+data class Game(
+    val id: Int,
+    val title: String,
+    val date: Long
+)
